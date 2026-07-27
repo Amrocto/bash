@@ -2,10 +2,10 @@
 
 cat << EOF
 Привет
-Моё имя ./name
-Сейчас я нахожусь в ./show_pwd_path
-Мой домашний каталог ./show_home
+Моё имя $(./name)
+Сейчас я нахожусь в $(./show_pwd_path)
+Мой домашний каталог $(./show_home)
 Моя ОС 
-./show_OS
+$(./show_OS)
 EOF
-./name
+
