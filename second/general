@@ -1,3 +1,6 @@
+$(./name_file)
+$(./opposite)
+
 read -p "Привет, какой сегодня день недели? " WEEKDAY
 echo "Уже ${WEEKDAY}"
 read -p "Какое сегодня число? " DAY
