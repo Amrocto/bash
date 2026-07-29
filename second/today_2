@@ -1,0 +1,3 @@
+read -p "Введите сегодняшний день недели: " TODAY
+read -p "А какое число? " NUMBER
+echo "Сегодня: ${TODAY} ${NUMBER}"
