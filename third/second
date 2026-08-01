@@ -1,0 +1,12 @@
+var=$1
+
+echo "1 * ${var} = $((1*$var))"
+echo "2 * ${var} = $((2*$var))"
+echo "3 * ${var} = $((3*$var))"
+echo "4 * ${var} = $((4*$var))"
+echo "5 * ${var} = $((5*$var))"
+echo "6 * ${var} = $((6*$var))"
+echo "7 * ${var} = $((7*$var))"
+echo "8 * ${var} = $((8*$var))"
+echo "9 * ${var} = $((9*$var))"
+echo "10 * ${var} = $((10*$var))"
