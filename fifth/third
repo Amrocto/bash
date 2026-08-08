@@ -5,11 +5,9 @@ if [ $num -le 3 ]; then echo "prime"; return; fi
 for ((i=2; i*i<=num; i++))
 do
 	if [[ $((num % i)) -eq 0 ]]; then echo "not prime"; return;
-else
-echo "prime"
-return
  fi 
 done
+echo "prime"
 }
 
 prime
