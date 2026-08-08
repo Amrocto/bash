@@ -1,0 +1,11 @@
+while true
+do
+read -p "enter the num: " num 
+if [[ $num -eq 2 || $num -eq 3 || $num -eq 5 ]]; then echo "$num is prime"
+#elif [[ $((num % 5)) -eq 0 ]]; then echo "$num is'nt prime"
+#elif (( $(echo "sqrt($num) % 1 != 0" | bc -l) )) ; then echo "$num is'nt prime"
+elif [[ $((( num - 1 ) % 6 )) -eq 0 ]]; then echo "$num is prime"; 
+elif [[ $((( num + 1 ) % 6 )) -eq 0 ]]; then echo "$num is prime"
+else echo "$num is'nt prime"
+fi
+done
