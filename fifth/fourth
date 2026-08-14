@@ -1,0 +1,11 @@
+read -p "enter the number until: " edge
+num_1=0
+num_2=1
+for item in $(seq 1 $edge)
+do
+echo -n "$num_1 "
+sum=$((num_1+$num_2))
+num_1=$num_2
+num_2=$sum
+done
+
