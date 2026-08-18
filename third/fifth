@@ -1,0 +1,9 @@
+a=$1
+b=$2
+c=$3
+
+sum=$(echo "($a+$b+$c)/2" | bc -l)
+area=$(echo "sqrt($sum*($sum-$a)*($sum-$b)*($sum-$c))" | bc -l )
+
+printf "Площадь треугольника: %.2f\n" "$area"
+

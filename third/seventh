@@ -1,0 +1,3 @@
+read -p "Enter string: " STR
+read -p "Enter substring: " SUBSTR
+if [[ "$STR" == *"$SUBSTR"* ]]; then echo "consist"; else echo "not consist"; fi 
