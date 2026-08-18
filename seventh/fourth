@@ -1,3 +1,6 @@
 week_array=("Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday")
-week_array=("${week_array[@]:0:2}" "${week_array[4]}" ${week_array[@]:3:1}" "{week_array[2]" "${week_array[@]:5}")
+#week_array=("${week_array[@]:0:2}" "${week_array[4]}" "${week_array[@]:3:1}" "${week_array[2]}" "${week_array[@]:5}")
+temp=${week_array[2]}
+week_array[2]=${week_array[4]}
+week_array[4]=$temp
 echo ${week_array[@]}
