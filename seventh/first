@@ -1,0 +1,7 @@
+read -p "enter name of user: " user
+read -p "enter UID: " uid
+
+for host in $(cat servers.txt)
+do
+ssh root@$host "useradd -u $uid $user"
+done

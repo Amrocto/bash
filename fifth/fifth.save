@@ -1,0 +1,17 @@
+#read -p "Enter edge value for recursive: " edge
+recurse() {
+length=$1
+#if [ $edge -ne 1 ]
+#then
+#echo "value $edge"
+#((edge --))
+#recurse
+#fi
+echo 0
+((length --))
+recurse
+}
+recurse 5
+
+
+# 0 1 1 2 3 5

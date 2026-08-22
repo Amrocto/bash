@@ -1,0 +1,13 @@
+function prime() {
+read -p "enter the num: " num 
+if [ $num -lt 2 ]; then echo "not prime"; return; fi
+if [ $num -le 3 ]; then echo "prime"; return; fi
+for ((i=2; i*i<=num; i++))
+do
+	if [[ $((num % i)) -eq 0 ]]; then echo "not prime"; return;
+ fi 
+done
+echo "prime"
+}
+
+prime
