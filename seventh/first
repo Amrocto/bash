@@ -1,2 +1,0 @@
-week_array=("Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday")
-echo ${week_array[@]}

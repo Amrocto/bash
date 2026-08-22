@@ -1,3 +1,0 @@
-week_array=("Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday")
-week_array+=("Earthsday")
-echo ${week_array[@]}

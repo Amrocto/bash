@@ -1,2 +1,1 @@
-week_array=("Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday")
-echo ${#week_array[@]}
+df | awk '{print $5}' | tail +2

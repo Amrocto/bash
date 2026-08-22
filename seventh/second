@@ -1,3 +1,4 @@
-week_array=("Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday")
-read -p "write a num of week: " week_num
-echo ${week_array[$((week_num-1))]}
+declare -A backup_dirs
+dest_dir
+dest_server
+backup_time
