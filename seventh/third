@@ -1,9 +1,9 @@
-declare -a filesystems
-filesystems+=($(df | awk '{print $5}' | tail -n +2 | cut -d "%" -f1))
-for value in ${filesystems[@]}
+declare -a filesystems=("/" "/home")
+for filesystem in ${filesystems[@]}
 do
-if [[ $value -ge 90 ]]; then 
-echo "memory exhaustion" > ./alert.txt
-fi
+	usage=($(df "$filesystem" | awk '{print $5}' | tail -n +2 | cut -d "%" -f1))
+	if [[ $usage -ge 90 ]]; then 
+		echo "memory exhaustion" > /alert.txt
+	fi
 done
 #echo ${filesystems[@]}
