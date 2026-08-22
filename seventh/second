@@ -1,4 +1,9 @@
-declare -A backup_dirs
-dest_dir
-dest_server
-backup_time
+declare -a backup_dirs=("$@")
+dest_dir="/backups"
+echo "${backup_dirs[@]}"
+dest_server="backupuser@192.168.1.100"
+backup_time=date
+
+tar cvzf /tmp/backups.tar.gz ${backup_dirs[@]}
+scp /tmp/backups.tar.gz $dest_server:/
+rm /tmp/backups.tar.gz

@@ -3,5 +3,5 @@ read -p "enter UID: " uid
 
 for host in $(cat servers.txt)
 do
-ssh $user@$host "useradd -u $uid $user"
+ssh root@$host "useradd -u $uid $user"
 done
