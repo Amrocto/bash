@@ -1,0 +1,17 @@
+#read -p "Enter edge value for recursive: " edge
+a=0
+b=1
+read -p "enter edge value: " len
+recurse() {
+if [ $len -lt 1 ]; then return 1; fi
+echo "$a"
+next=$((a+b))
+a=$b
+b=$next
+((len --))
+recurse
+}
+recurse 
+
+
+# 0 1 1 2 3 5
